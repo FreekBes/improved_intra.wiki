@@ -1,0 +1,1 @@
+Welcome to the wiki of Improved Intra 42! Here you can find all sorts of information about the extension.
