@@ -6,7 +6,7 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * A dark theme for all of Intra (this is what the extension [originally started as](https://github.com/FreekBes/improved_intra/tree/v1.3.0)).
 * Color schemes for the entire website, allowing one to change the theme color of the Intranet.
 * Customizable banners for user profiles, visible for everyone with the extension installed.
-* When a user is logged in, clicking on their location in the banner will open a cluster map and mark their location.
+* When a user is logged in, clicking on their location in the banner will open a cluster map and mark their location. If this does not work for your campus, please add your campus's cluster map using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
 * Social media links on user profiles: GitHub (more platforms are planned for the future).
 * Show cumulative logtime hours per week and per month in logtime charts.
 * (Optional) removal of the annoyingly placed broadcasts FAB button, which is unused by some campuses.
