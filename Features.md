@@ -14,6 +14,8 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * The dates of planned events in the agenda on the dashboard will include the name of the day (Monday, Tuesday, etc).
 * Small animations here and there to soothe the eyes.
 * Add link to the [MLX42](https://github.com/codam-coding-college/MLX42) project in the attachments section on project pages using the MiniLibX library.
+* Add link to [Find Peers](https://find-peers.joppekoers.nl/) on every project page
+* Replace almost all icons for project attachments to make them more distinguishable
 
 ## Special additions for the [Codam](https://www.codam.nl/en/) campus (Amsterdam)
 * Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week).
