@@ -97,11 +97,13 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * All instances of [pde-bakk](https://profile.intra.42.fr/users/pde-bakk)'s profile picture are shaped like a pear (this user's first name means pear🍐 in Dutch).
 * On April Fool's day, all of Intra will use the [Comic Sans](https://en.wikipedia.org/wiki/Comic_Sans) font.
 * Some users have custom emotes for their progress towards Codam's Monitoring System (this option has to be enabled in the extension's options menu for them to appear). Clicking on the emote will change it back to its original state. This easter egg was brought over from the [Codam's Monitoring Progress for Intra](https://github.com/FreekBes/codam_intra_monit_system_display), when this extension was merged into Improved Intra with update [v2.0.0](https://github.com/FreekBes/improved_intra/releases/tag/v2.0.0). Here's an overview of all users and their custom emote listed in the source code:
-   * [fbes](https://profile.intra.42.fr/users/fbes): a cannon. Received for being the creator of the extension.
+   * [fbes](https://profile.intra.42.fr/users/fbes): a lighthouse. Received for being the creator of the extension.
    * [lde-la-h](https://profile.intra.42.fr/users/lde-la-h): a cactus. Received for being a contributor.
    * [jgalloni](https://profile.intra.42.fr/users/jgalloni): a bug. Received for reasons unknown.
    * [ieilat](https://profile.intra.42.fr/users/ieilat): a pacman ghost. Received for reporting many bugs.
    * [pde-bakk](https://profile.intra.42.fr/users/pde-bakk): a crown. Received for being a contributor.
    * [pvan-dij](https://profile.intra.42.fr/users/pvan-dij): a pack of milk. Received for almost drinking 8 liter packs of milk during a 24-hour coding challenge.
+   * [jkoers](https://profile.intra.42.fr/users/jkoers): a security camera. Received for being a contributor.
+* To make it easier to pick an emote to use on a profile for the easter egg above, an overview of emotes is included in the extension. This overview can be opened by rapidly clicking 5 times on the "Improved Intra 42 Settings" header in the extension's options page.
 
 </details>
