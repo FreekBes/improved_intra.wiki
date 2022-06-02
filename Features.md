@@ -7,18 +7,18 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * Color schemes for the entire website, allowing one to change the theme color of the Intranet.
 * Customizable banners for user profiles, visible for everyone with the extension installed.
 * When a user is logged in, clicking on their location in the banner will open a cluster map and mark their location. If this does not work for your campus, please add your campus's cluster map using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
-* Social media links on user profiles: GitHub (more platforms are planned for the future).
+* Social media links on user profiles: GitHub, GitLab (more platforms are planned for the future).
 * Show cumulative logtime hours per week and per month in logtime charts.
 * (Optional) removal of the annoyingly placed broadcasts FAB button, which is unused by some campuses.
 * An option to hide the Black Hole absorption from profiles for less stress.
 * The dates of planned events in the agenda on the dashboard will include the name of the day (Monday, Tuesday, etc).
 * Small animations here and there to soothe the eyes.
 * Add link to the [MLX42](https://github.com/codam-coding-college/MLX42) project in the attachments section on project pages using the MiniLibX library.
-* Add link to [Find Peers](https://find-peers.joppekoers.nl/) on every project page
+* Add link to [Find Peers](https://find-peers.codam.nl/) on every project page
 * Replace almost all icons for project attachments to make them more distinguishable
 
 ## Special additions for the [Codam](https://www.codam.nl/en/) campus (Amsterdam)
-* Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week).
+* Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week). The extension calculates this progress using a user's logtime, or, if manually provided by the user, their actual building time.
 * An option to automatically equip [coalition rank titles](https://github.com/codam-coding-college/CoalitionRanks).
 
 ## Is your campus in need of some special functionality?
