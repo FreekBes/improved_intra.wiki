@@ -12,22 +12,24 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * (Optional) removal of the annoyingly placed broadcasts FAB button, which is unused by some campuses.
 * An option to hide the Black Hole absorption from profiles for less stress.
 * The dates of planned events in the agenda on the dashboard will include the name of the day (Monday, Tuesday, etc).
+* A button to view another user's feedback logs is added to all user profiles.
 * Small animations here and there to soothe the eyes.
-* Add link to the [MLX42](https://github.com/codam-coding-college/MLX42) project in the attachments section on project pages using the MiniLibX library.
-* Add link to [Find Peers](https://find-peers.codam.nl/) on every project page
-* Replace almost all icons for project attachments to make them more distinguishable
-
-## Special additions for the [Codam](https://www.codam.nl/en/) campus (Amsterdam)
-* Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week). The extension calculates this progress using a user's logtime, or, if manually provided by the user, their actual building time.
-* An option to automatically equip [coalition rank titles](https://github.com/codam-coding-college/CoalitionRanks).
-
-## Is your campus in need of some special functionality?
-Feel free to create a branch, implement your (optional) features, test them and create a pull request! Any additions that are focused on specific campuses should be saved in the *features/campus/[insert_location_here]* folder of the repository. Take a look at [Codam's folder](https://github.com/FreekBes/improved_intra/tree/main/features/campus/codam) for an example.
-
+* A link to the [MLX42](https://github.com/codam-coding-college/MLX42) project in the attachments section on project pages using the MiniLibX library.
+* A link to [Find Peers](https://find-peers.codam.nl/) on every project page.
+* Almost all icons for project attachments are replaced to make them more distinguishable.
 
 # Revitalizations of old, abandoned Intranet features
 
 * An option to use the old Black Hole absorption countdown instead of showing just the absorption date.
+
+## Special additions for the [Codam](https://www.codam.nl/en/) campus (Amsterdam)
+* Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week). The extension calculates this progress using a user's logtime, or, if manually provided by the user, their actual building time.
+* An option to automatically equip [coalition rank titles](https://github.com/codam-coding-college/CoalitionRanks).
+* Replace the logtime chart with a building time chart (if provided by user).
+
+## Is your campus in need of some special functionality?
+Feel free to create a branch, implement your (optional) features, test them and create a pull request! Any additions that are focused on specific campuses should be saved in the *features/campus/[insert_location_here]* folder of the repository. Take a look at [Codam's folder](https://github.com/FreekBes/improved_intra/tree/main/features/campus/codam) for an example.
+
 
 
 # Bugfixes for the Intranet
@@ -85,6 +87,7 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Fix margins and paddings of profile banner elements on smaller screens (<991 pixels).
 * Fix month overview for events on smaller screens (<768 pixels).
 * Removal of the top padding on user-infos box for smaller screens (<768 pixels), which looks bad with coalition banners starting out of nowhere (hanging in the air).
+* Fix line breaks not being displayed in evaluation feedback.
 
 
 # Easter eggs
@@ -98,12 +101,13 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * On April Fool's day, all of Intra will use the [Comic Sans](https://en.wikipedia.org/wiki/Comic_Sans) font.
 * Some users have custom emotes for their progress towards Codam's Monitoring System (this option has to be enabled in the extension's options menu for them to appear). Clicking on the emote will change it back to its original state. This easter egg was brought over from the [Codam's Monitoring Progress for Intra](https://github.com/FreekBes/codam_intra_monit_system_display), when this extension was merged into Improved Intra with update [v2.0.0](https://github.com/FreekBes/improved_intra/releases/tag/v2.0.0). Here's an overview of all users and their custom emote listed in the source code:
    * [fbes](https://profile.intra.42.fr/users/fbes): a lighthouse. Received for being the creator of the extension.
-   * [lde-la-h](https://profile.intra.42.fr/users/lde-la-h): a cactus. Received for being a contributor.
-   * [jgalloni](https://profile.intra.42.fr/users/jgalloni): a bug. Received for reasons unknown.
+   * [hsmits](https://profile.intra.42.fr/users/hsmits): a vector icon. Received for being a contributor.
    * [ieilat](https://profile.intra.42.fr/users/ieilat): a pacman ghost. Received for reporting many bugs.
+   * [jgalloni](https://profile.intra.42.fr/users/jgalloni): a bug. Received for reasons unknown.
+   * [jkoers](https://profile.intra.42.fr/users/jkoers): a security camera. Received for being a contributor.
+   * [lde-la-h](https://profile.intra.42.fr/users/lde-la-h): a cactus. Received for being a contributor.
    * [pde-bakk](https://profile.intra.42.fr/users/pde-bakk): a crown. Received for being a contributor.
    * [pvan-dij](https://profile.intra.42.fr/users/pvan-dij): a pack of milk. Received for almost drinking 8 liter packs of milk during a 24-hour coding challenge.
-   * [jkoers](https://profile.intra.42.fr/users/jkoers): a security camera. Received for being a contributor.
 * To make it easier to pick an emote to use on a profile for the easter egg above, an overview of emotes is included in the extension. This overview can be opened by rapidly clicking 5 times on the "Improved Intra 42 Settings" header in the extension's options page.
 
 </details>
