@@ -17,6 +17,9 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * A link to the [MLX42](https://github.com/codam-coding-college/MLX42) project in the attachments section on project pages using the MiniLibX library.
 * A link to [Find Peers](https://find-peers.codam.nl/) on every project page.
 * Almost all icons for project attachments are replaced to make them more distinguishable.
+* A button to view feedback logs on all user profiles, not just your own dashboard.
+* An option to view more cursuses in the Holy Graph.
+* Type `intra [query]` in the browser's omnibar to quickly search Intra.
 
 # Revitalizations of old, abandoned Intranet features
 
@@ -54,6 +57,7 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Removal of the white background of the achievement item container. Can be transparent, since its parent's background is already white.
 * Removal of the white background of the skill chart and logtime goal meter.
 * Removal of the white background of evaluation sheet questions (evaluation sheet background is already white).
+* Removal of the white background of profile infos box in profile headers for screens <480 pixels wide.
 * Fix sizing issues for achievement containers, which caused them to display weirdly. Also fixed the text overflow in this element: the title can only use one line, the description two. If overflow is detected, an ellipsis is added. Those descriptions shouldn't be so long anyways. By hovering over the text, the full text will be displayed in a (system) tooltip.
 * Removal of the border radius on buttons that have an element to the right of it (input groups).
 * Fixed the *give up* button stretching the entire project page.
@@ -88,6 +92,8 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Fix month overview for events on smaller screens (<768 pixels).
 * Removal of the top padding on user-infos box for smaller screens (<768 pixels), which looks bad with coalition banners starting out of nowhere (hanging in the air).
 * Fix line breaks not being displayed in evaluation feedback.
+* Fix logtime charts sometimes being shifted and only showing three or even two months of past logtime.
+* Fix vertical alignment of user badges on profile banners.
 
 
 # Easter eggs
