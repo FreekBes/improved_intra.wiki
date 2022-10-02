@@ -6,7 +6,7 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * A dark theme for all of Intra (this is what the extension [originally started as](https://github.com/FreekBes/improved_intra/tree/v1.3.0)).
 * Color schemes for the entire website, allowing one to change the theme color of the Intranet.
 * Customizable banners for user profiles, visible for everyone with the extension installed.
-* When a user is logged in, clicking on their location in the banner will open a cluster map and mark their location. If this does not work for your campus, please add your campus's cluster map using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
+* When a user is logged in, clicking on their location in the banner will open the cluster map and mark their location. If your campus has no cluster map on Intra but uses an external one, please add it using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
 * On user profiles, next to project marks, stars are displayed when this user's work was flagged as outstanding.
 * Social media links on user profiles: GitHub, GitLab (more platforms are planned for the future).
 * Show cumulative logtime hours per week and per month in logtime charts.
@@ -21,6 +21,7 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * A button to view feedback logs on all user profiles, not just your own dashboard.
 * An option to view more cursuses in the Holy Graph.
 * Type `intra [query]` in the browser's omnibar to quickly search Intra.
+* Slightly improved layout of the 42 API documentation
 
 # Revitalizations of old, abandoned Intranet features
 
@@ -96,6 +97,7 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Fix logtime charts sometimes being shifted and only showing three or even two months of past logtime.
 * Fix vertical alignment of user badges on profile banners.
 * Horizontally aligned the marks and mark icons of projects on user profiles.
+* Removal of the Feedback button on the API page (it leads to nowhere)
 
 
 # Easter eggs
