@@ -98,6 +98,8 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Fix vertical alignment of user badges on profile banners.
 * Horizontally aligned the marks and mark icons of projects on user profiles.
 * Removal of the Feedback button on the API page (it leads to nowhere)
+* Removal of the transparent line between the header and content containers of dialog modals
+* Fix margin for "Feedback Logs" button in Projects container on dashboard and profiles
 
 
 # Easter eggs
