@@ -8,6 +8,7 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * Customizable banners for user profiles, visible for everyone with the extension installed.
 * When a user is logged in, clicking on their location in the banner will open the cluster map and mark their location. If your campus has no cluster map on Intra but uses an external one, please add it using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
 * On user profiles, next to project marks, stars are displayed when this user's work was flagged as outstanding.
+* Projects that a student has completed are sorted by name, alphabetically.
 * Social media links on user profiles: GitHub, GitLab (more platforms are planned for the future).
 * Show cumulative logtime hours per week and per month in logtime charts.
 * (Optional) removal of the annoyingly placed broadcasts FAB button, which is unused by some campuses.
@@ -100,6 +101,7 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Removal of the Feedback button on the API page (it leads to nowhere)
 * Removal of the transparent line between the header and content containers of dialog modals
 * Fix margin for "Feedback Logs" button in Projects container on dashboard and profiles
+* Add alphabetical sorting to "Add administration users" select box on Internship validation page (staff only)
 
 
 # Easter eggs
