@@ -9,8 +9,10 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * When a user is logged in, clicking on their location in the banner will open the cluster map and mark their location. If your campus has no cluster map on Intra but uses an external one, please add it using [this guide](https://github.com/FreekBes/improved_intra/wiki/Contributing#adding-your-campus-clustermap)!
 * On user profiles, next to project marks, stars are displayed when this user's work was flagged as outstanding.
 * Projects that a student has completed can be sorted by name, alphabetically, or by completion date.
+* Synchronize calendar events with your own personal calendar app.
 * Social media links on user profiles: GitHub, GitLab (more platforms are planned for the future).
 * Show cumulative logtime hours per week and per month in logtime charts.
+* Logtime charts start with Monday as the first day of the week in localizations where this is the case (basically everywhere).
 * (Optional) removal of the annoyingly placed broadcasts FAB button, which is unused by some campuses.
 * An option to hide the Black Hole absorption from profiles for less stress.
 * The dates of planned events in the agenda on the dashboard will include the name of the day (Monday, Tuesday, etc).
@@ -29,7 +31,6 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * An option to use the old Black Hole absorption countdown instead of showing just the absorption date.
 
 ## Special additions for the [Codam](https://www.codam.nl/en/) campus (Amsterdam)
-* Replacement of the Black Hole absorption countdown with a percentage showing a user's progress towards their Monitoring System goals (min. 24 hours of building time per week). The extension calculates this progress using a user's logtime, or, if manually provided by the user, their actual building time.
 * An option to automatically equip [coalition rank titles](https://github.com/codam-coding-college/CoalitionRanks).
 * Replace the logtime chart with a building time chart (if provided by user).
 
@@ -102,6 +103,7 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * Removal of the transparent line between the header and content containers of dialog modals
 * Fix margin for "Feedback Logs" button in Projects container on dashboard and profiles
 * Add alphabetical sorting to "Add administration users" select box on Internship validation page (staff only)
+* Fix the browser's back button bringing you to raw JSON output after clicking on someone's profile in the clustermap
 
 
 # Easter eggs
@@ -115,8 +117,8 @@ _Note: if you're working for the 42 Network and have access to the repositories 
 * On April Fool's day, all of Intra will use the [Comic Sans](https://en.wikipedia.org/wiki/Comic_Sans) font.
 
 
-# Old easter eggs
-* Some users have custom emotes for their progress towards Codam's Monitoring System (this option has to be enabled in the extension's options menu for them to appear). Clicking on the emote will change it back to its original state. This easter egg was brought over from the [Codam's Monitoring Progress for Intra](https://github.com/FreekBes/codam_intra_monit_system_display), when this extension was merged into Improved Intra with update [v2.0.0](https://github.com/FreekBes/improved_intra/releases/tag/v2.0.0). Here's an overview of all users and their custom emote listed in the source code:
+## Removed easter eggs
+* Some users had custom emotes for their progress towards Codam's Monitoring System (this option had to be enabled in the extension's options menu for them to appear). Clicking on the emote would change it back to its original state. This easter egg was brought over from the [Codam's Monitoring Progress for Intra](https://github.com/FreekBes/codam_intra_monit_system_display), when this extension was merged into Improved Intra with update [v2.0.0](https://github.com/FreekBes/improved_intra/releases/tag/v2.0.0). Here's an overview of all users and their custom emote listed in the source code:
    * [fbes](https://profile.intra.42.fr/users/fbes): a lighthouse. Received for being the creator of the extension.
    * [hsmits](https://profile.intra.42.fr/users/hsmits): a vector icon. Received for being a contributor.
    * [ieilat](https://profile.intra.42.fr/users/ieilat): a pacman ghost. Received for reporting many bugs.
