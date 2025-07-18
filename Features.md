@@ -25,6 +25,8 @@ The Improved Intra 42 browser extension introduces many features and bugfixes. T
 * An option to view more cursuses in the Holy Graph.
 * Type `intra [query]` in the browser's omnibar to quickly search Intra.
 * Slightly improved layout of the 42 API documentation
+* Clickable project names in scheduled evaluation reminders on the Intra dashboard and user profiles, bringing you to the corresponding project.
+* Made the "Manage slots" page use the local datetime format.
 
 # Revitalizations of old, abandoned Intranet features
 
